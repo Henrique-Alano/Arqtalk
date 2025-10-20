@@ -1,0 +1,160 @@
+    *{
+         margin: 0;
+  padding: 0;
+    box-sizing: border-box;
+}
+@import url('https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Serif:ital,opsz,wght@0,8..144,100..900;1,8..144,100..900&display=swap');
+
+body {
+    margin:0;
+    padding: 0;
+        font-family: 'Roboto', sans-serif;
+        background-color: #b58647}
+
+
+
+
+    
+  .navbar {
+    background-color: #725227;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 100px;
+    width: 100%;
+    padding: 0 20px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    width: 90px;
+    height: 90px;
+    background-color: #725227;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo h1 {
+    font-family: "Playfair Display", serif;
+    font-size: 35px;
+    color: black;
+    margin: 0;
+    padding: 0;
+    line-height: 1;
+    text-align: center;
+}
+
+
+.menu {
+    display: flex;
+    gap: 20px;
+    font-family: "Playfair Display", serif;
+    color: black;
+    align-items: center;
+}
+
+.menu a {
+    background: var(--card-bg);
+      border-radius: 14px;
+      box-shadow: var(--shadow);
+      border: 1px solid var(--border);
+      padding: 1.2em 1em 1em 1.2em;
+      transition: background 0.22s, box-shadow 0.22s, border-color 0.22s;
+      
+      justify-content: space-between;
+    color: black;
+    text-decoration: none;
+    font-size: 20px;
+    padding: 10px 16px;
+    text-decoration: none;
+      font-weight: 600;
+    
+}
+
+.menu a:hover {
+    border-radius: 15%;
+    background-color: #593e1b;
+    border: 2px solid white;
+    color: white;
+      background: var(--card-hover);
+      box-shadow: 0 6px 24px white;
+      border-color: white;
+          transform: translateY(-2px);
+            animation-delay: 0.8s;
+}
+.head{
+    background-size: cover;
+    background-image: url(/images/istockphoto-1312318046-612x612.jpg);
+    height: 550px;
+    width: 100%;
+    text-align: center;
+    font-family: "League Spartan", serif;
+    color: black;
+    letter-spacing: 2px;
+    font-size: 80px;
+    margin-top: 0;
+    
+}
+.social-float {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    gap: 10px; 
+}
+.whatsapp-floa img {
+      width: 50px;
+    height: 50px;
+    min-width: 50px;
+    min-height: 50px;
+    max-width: 50px;
+    max-height: 50px;
+    border-radius: 100%; 
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease; 
+}
+
+.instagram-floa img {
+    width: 50px;
+    height: 50px;
+    min-width: 50px;
+    min-height: 50px;
+    max-width: 50px;
+    max-height: 50px;
+    border-radius: 100%; 
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease; 
+}
+
+.whatsapp-floa img:hover {
+    transform: scale(1.1);
+}
+.instagram-floa img:hover {
+    transform: scale(1.1);
+}
+ h1 {
+     font-family: "Playfair Display", serif;
+ }
+ .h1in {
+    text-align: center;
+    color: black;
+    font-size: xx-large;
+ }
+ .pinicio{
+    text-align: center;
+    font-size: larger;
+
+}
+.obj{
+    border: 2px solid black;
+    border-radius: 5%;
+    align-items: center;
+    width: 95%;
+    height: 300px;
+}
